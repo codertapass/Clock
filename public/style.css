@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+.tapas {
+  width: 100%;
+  height: 100vh;
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cool-clock {
+  width: 50rem;
+  height: auto;
+  background-color: blue;
+  position: relative;
+  border-radius: 5rem;
+}
+.cool-clock::after {
+  content: "";
+  width: 30rem;
+  height: 10rem;
+  background-color: crimson;
+  position: absolute;
+  top: -8rem;
+  left: 50%;
+  transform: translate(-50%, 0);
+  border-radius: 50% 50% 0 0;
+}
+.cool-clock::before {
+  content: "";
+  width: 5rem;
+  height: 5rem;
+  /* background-color: aqua; */
+  position: absolute;
+  top: -12rem;
+  left: 50%;
+  transform: translate(-50%, 0);
+  z-index: 1;
+  border: 5px solid #222;
+  border-radius: 50%;
+}
+.clock-tap {
+  font-size: 6rem;
+  font-family: "Courier New", Courier, monospace;
+  color: #fff;
+  padding: 5rem;
+  text-align: center;
+}
+/* responsive */
+/* responsive */
+@media (max-width: 768px) {
+  .cool-clock {
+    width: 90%;
+    border-radius: 3rem;
+  }
+
+  .clock-tap {
+    font-size: 4rem;
+    padding: 3rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+  .cool-clock {
+    width: 95%;
+    border-radius: 2rem;
+  }
+
+  .clock-tap {
+    font-size: 3rem;
+    padding: 2rem;
+  }
+
+  .tapas {
+    padding: 1rem;
+  }
+}
+

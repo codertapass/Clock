@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "clock-made-by-tapas",
+    "clock": "digital-clock-tkp"
+  },
+  "targets": {},
+  "etags": {}
+}
